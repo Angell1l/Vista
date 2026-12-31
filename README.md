@@ -1,7 +1,7 @@
 <p align="center"><img src="docs/icon.png" width="96" alt="Vista"></p>
 <h1 align="center">Vista</h1>
 <p align="center">A free wallpaper browser and typography studio for macOS.</p>
-<p align="center"><a href="https://github.com/Angell1l/Vista/releases/latest/download/Vista-macOS.zip"><strong>Download Vista for Mac</strong></a> · <a href="https://github.com/Angell1l/Vista/releases/latest">Release notes</a> · <a href="docs/README.he.md">מדריך בעברית</a></p>
+<p align="center"><a href="https://github.com/Angell1l/Vista/releases/latest/download/Vista-macOS.zip"><strong>Download Vista for Mac</strong></a> · <a href="https://github.com/Angell1l/Vista/releases/latest">Release notes</a></p>
 
 ![Solstice, Vision and Quiet Money from the included wallpaper collection](docs/collection.jpg)
 
